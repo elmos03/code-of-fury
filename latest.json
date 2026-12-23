@@ -1,5 +1,5 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "notes": [
   "בגדים אמיתיים עם תפרים ושוליים לכל הלוחמים, חמש מציגות סיבובים שמתחלפות באקראי, קהל מגוון עם לבוש שמתאים למקום, ותאורה יפה יותר. מעכשיו המשחק מודיע לבד כשיש גרסה חדשה.",
   "Real clothes with seams and hems for every fighter, five ring-card presenters who take turns at random, a varied crowd dressed for the place, and better light. From now on the game tells you by itself when a new version is out."
@@ -1554,8 +1554,8 @@
    "size": 52642
   },
   "app.js": {
-   "sha256": "b193148e036d12492060bce3a0b7d94ea8cbcdf730147764e760c6863f114475",
-   "size": 1720366
+   "sha256": "a6a92145f3c6b711f75127ca89348a3a0902eb0d94291a0be603358ea4dd4dc5",
+   "size": 1720823
   }
  }
 }
