@@ -16,6 +16,8 @@
     var n = 'assets/' + path, f = C.patch && C.patch.files[n]; if (f) { var ab = await C.db.get('f:' + f.v + ':' + n); if (ab) return b64(ab); }
     return new Promise(function (ok, no) { wait[path] = { ok: ok }; script('data/' + path.replace(/\//g, '__') + '.js').then(function () { if (wait[path]) { delete wait[path]; no(new Error('bad ' + path)); } }, no); });
   };
+  // the program version reads its files directly; only files that an update replaced come from the store
+  if (location.protocol === 'cof:') { delete window.__COF_LOAD; window.__COF_GET = async function (path) { var n = 'assets/' + path, f = C.patch && C.patch.files[n]; return f ? await C.db.get('f:' + f.v + ':' + n) || null : null; }; }
   function tries(v) { try { if (v === undefined) return +localStorage.getItem('cof-tries') || 0; if (v) localStorage.setItem('cof-tries', v); else localStorage.removeItem('cof-tries'); } catch (e) { } return 0; }
   window.__COF_OK = function () { tries(0); };
   window.__COF_FAIL = function () { if (C.patch) { C.db.clear().then(function () { tries(0); location.reload(); }); } };

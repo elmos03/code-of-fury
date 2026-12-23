@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>Code of Fury</title><body dir="rtl" style="font:20px sans-serif;background:#0b0c12;color:#fff;text-align:center;padding-top:20vh"><p id="m"></p><script>
+// moves the progress of the first version (it ran in the browser) to the new one: saves it as a small file
+var s = localStorage.getItem('code-of-fury'), m = document.getElementById('m'); if (!s) m.textContent = 'אין כאן התקדמות שמורה'; else { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([s], { type: 'application/json' })); a.download = 'code-of-fury-save.json'; document.body.append(a); a.click(); m.textContent = 'ההתקדמות נשמרה. אפשר לסגור את החלון'; }
+</script>

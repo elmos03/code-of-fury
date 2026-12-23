@@ -25,9 +25,16 @@ pmndrs assets (HDRI) - CC0 1.0 - github.com/pmndrs/assets
 VCSL (instrument samples used in the music) - Versilian Studios LLC. - CC0 1.0 - github.com/sgossner/VCSL
 Big Rusty Drums, Black And Green Guitars, Black And Blue Basses, Shinyguitar (instrument samples used in the
   music) - Karoryfer Samples - CC0 1.0 - github.com/sfzinstruments
-Kokoro-82M (the spoken lines were generated with this model; the model itself is not included) - hexgrad -
-  Apache License 2.0 - huggingface.co/hexgrad/Kokoro-82M
+Spoken lines: every voice in the game is computer generated, no real person speaks. They were made with BlueTTS
+  (the models themselves are not included):
+  BlueTTS - Maxim Melichov and contributors - MIT; its audio decoder comes from Supertonic-3 by Supertone Inc. -
+  BigScience OpenRAIL-M (the use restrictions of that licence are respected)
+  Voice references: LibriTTS-R corpus - Y. Koizumi et al., 2023, from LibriTTS (H. Zen et al.) and LibriVox -
+  CC BY 4.0 - creativecommons.org/licenses/by/4.0 - blended, changed in pitch and pace, and processed
+  RenikudPlus and polyg2p (pronunciation) - Maxim Melichov and contributors - Apache License 2.0
 Rubik, Secular One (fonts) - SIL Open Font License 1.1, full text below
+Electron (the window the game runs in) - MIT, electronjs.org; its licence and those of Chromium are in the files
+  LICENSE and LICENSES.chromium.html next to the game
 three.js - MIT, postprocessing - Zlib, N8AO - CC0 1.0, full texts below
 CC0 1.0 full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
 

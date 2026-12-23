@@ -1,13 +1,13 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "notes": [
-  "הגרסה הראשונה",
-  "First release"
+  "משחק בחלון משלו ובמסך מלא. עלייה חלקה יותר, הליכה ותנועות טבעיות, 84 מכות חדשות בשני כפתורים, יריבים ערניים וקולות חדשים.",
+  "Its own window and full screen. Smoother start, natural walking and movement, 84 new two-button strikes, livelier opponents and new voices."
  ],
  "files": {
   "assets/anim.bin": {
-   "sha256": "1954ec41cee22ac6724d3daada25c9274bb34de407944e1b11dcbcf000f07f44",
-   "size": 2565568
+   "sha256": "10d6503f81fb5a9d779e886bf989e7cce2f14c32a5140c6246fdcaee4f38dfe2",
+   "size": 2566352
   },
   "assets/ch/ashmedai.bin": {
    "sha256": "70b787290e73dbbb28bf46b82abed48a1085738b9706429903024b94cb306b0d",
@@ -66,8 +66,8 @@
    "size": 1177708
   },
   "assets/ch/referee.bin": {
-   "sha256": "d372a8f31dce6f518fdd0d74eeff8da1da67260e8a443e58340e4b03798b7a73",
-   "size": 1015528
+   "sha256": "3493d5ad653a5acfe9a9f3ac564000549db4f1bf664b834b42c2f49e738654a4",
+   "size": 994592
   },
   "assets/ch/ren.bin": {
    "sha256": "161239611dc5a02803a5b7ea47db4af6c9facf6951d430e050c8a49ed011eef6",
@@ -238,47 +238,47 @@
    "size": 184307
   },
   "assets/snd/a_birds.ogg": {
-   "sha256": "a1bd25797aa921b6432f507fd5ac7ab64f8e8d4bef214f77e45f0f45b216b0e3",
+   "sha256": "054884187e8c1f37e90a2d93ac3a1b1922b489275912edf77ad9d86ce5de25ee",
    "size": 168225
   },
   "assets/snd/a_city.ogg": {
-   "sha256": "870fc055cc8a29d1a14408dad92e88dee91ed6e47bd195b0d9dfa58651f96689",
+   "sha256": "d4c609e8d06be78ad9ce2aff4da5c203c2261cbe103ffac271417e1d4c9ecc40",
    "size": 120062
   },
   "assets/snd/a_crickets.ogg": {
-   "sha256": "3e16a9bdb57b61f1391de407ca82c657bd78be774383d36af7a2e54d204a747d",
+   "sha256": "c00b7d9f73fe1b8234997c4d754acacf041c2b571be2fb1f66b3b34463348bee",
    "size": 259218
   },
   "assets/snd/a_hall.ogg": {
-   "sha256": "ab3e154d9a05a198aa2db97652971e638a7cfcdf9e9ad318e37cc6ee969cb11f",
+   "sha256": "77a48349b72807e4d86c54abdf7da916071a86b792f3ed17140557189c5589d4",
    "size": 131057
   },
   "assets/snd/a_hood.ogg": {
-   "sha256": "2f552f893fa9ef4fe47401973bb0f119f1ab55cb3be11e53131224c37f865f31",
+   "sha256": "fd283ad7cdacbb202f024774eaf440b0445109b47f210218b13650e6e91ad5ae",
    "size": 119562
   },
   "assets/snd/a_market.ogg": {
-   "sha256": "c7c01741a7348fc6d1376b074d6bf132c22e757354e65e8e0a82feddc2a47055",
+   "sha256": "d47be848f95f71aee55effc72635e55643319829448c77986a5264bbc28a3805",
    "size": 130844
   },
   "assets/snd/a_park.ogg": {
-   "sha256": "b1fd41901fe2dccbbc785434b94aee7e58326fa2428ab20556adcab4b02c5355",
+   "sha256": "ee8797b809913202342c42bb6f90cc5d0b8c5441e1fadd9df272276fe5f178d9",
    "size": 128002
   },
   "assets/snd/a_sea.ogg": {
-   "sha256": "b08d169dbf921f5a43de3a8050e4c86014cf33bddad83b3d500780ce05832f7f",
+   "sha256": "e532b94c0eb6d1a907fd182e857aecad8d8a62dfd9ae367c3bffa3275cff25d2",
    "size": 127692
   },
   "assets/snd/a_storm.ogg": {
-   "sha256": "f4deae395695664ef3b4f3e78fe285ea6529606eb68bd5b0dc1fae7bfcba633c",
+   "sha256": "f484ab3ad73875bb4d842af0f2092f6303d8b79f5da68eafd45d220b39327c11",
    "size": 128283
   },
   "assets/snd/a_void.ogg": {
-   "sha256": "b3a6ca0fbff3a1be14f161b1f64420704537fc37ab4f3922b19faeb5af808229",
+   "sha256": "7683de0b49698b4575ddd2c7891b9efc5a9fc730b21d3ef476c138fb89518c7c",
    "size": 129220
   },
   "assets/snd/a_wind.ogg": {
-   "sha256": "d0df96983cca1ded233bbaae7104eca3f122fc74a76a3ce4d5679bc0a223ff9c",
+   "sha256": "e1a7dfd254764b198770a04649fdd21205cc7bcdb2d410472000ee18acc53dd1",
    "size": 126865
   },
   "assets/snd/m_arena.ogg": {
@@ -314,16 +314,16 @@
    "size": 1109098
   },
   "assets/snd/sfx.bin": {
-   "sha256": "87e630a1dd4cffb63e0ad6148ffcec6f2c92d9bcf6217a43abc32de249944103",
-   "size": 1435356
+   "sha256": "ef1360e5f193d1578edff0050e890c41b169f718381a226c91dfac585266acca",
+   "size": 1406922
   },
   "assets/snd/v_en.bin": {
-   "sha256": "ee2892679779733b1c64c4b5bcc3bc7583bdca543e362d1a5a1e85bc67a0cf5d",
-   "size": 1545718
+   "sha256": "b02dbde49636a3e6889eacfa83d2b95d51f1819fe82fb698ec1ebc583c5da870",
+   "size": 1608175
   },
   "assets/snd/v_he.bin": {
-   "sha256": "f54ca8850f91d1e929d4ea87070b55affda2a18c41bb55d4157a9ed9cc8521ea",
-   "size": 1610672
+   "sha256": "e512349e06e7abfb1254038842b07149078b09071828b7159e90242e798ce398",
+   "size": 1696733
   },
   "assets/st/asphalt.webp": {
    "sha256": "22fa387d06e7a938625582f4d097e02f0faf91ac3d03d4dc1cde68f0d4ee54f1",
@@ -1482,8 +1482,8 @@
    "size": 52642
   },
   "app.js": {
-   "sha256": "75a5c4c1bc70ea0d81f448130e7bd3e9f645621055c595e7c481b41ffba92147",
-   "size": 1665385
+   "sha256": "f3c1dd6f1488f7e922ca2b884f307fc3e0a7ddcae592945dcb0bcbd725044ef2",
+   "size": 1686843
   }
  }
 }
