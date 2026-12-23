@@ -1,8 +1,8 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "notes": [
-  "תיקונים לפי בקשות: מסך סאונד עם השתקה, כפתור חזרה בכל בחירה, טעינה עם התקדמות, הליכה חדשה, קולות מאמץ אמיתיים, קהל פעיל, שופט וניצחונות מתוקנים וקרב חלק יותר.",
-  "Requested fixes: sound screen with mute, a back button everywhere, loading with progress, new footwork, real effort voices, a livelier crowd, a fixed referee and victories, and smoother fights."
+  "טעינה חלקה: המסך כבר לא נתקע בכניסה הראשונה לזירה, ופס הטעינה זז כל הזמן, גם בפתיחת המשחק.",
+  "Smooth loading: the screen no longer freezes the first time you enter a stage, and the loading bar keeps moving, also when the game starts."
  ],
  "files": {
   "assets/anim.bin": {
@@ -1482,8 +1482,8 @@
    "size": 52642
   },
   "app.js": {
-   "sha256": "b55119a9951d1649f43d8c34d53770e8ae11f86f44c921b81a303904395153fa",
-   "size": 1701244
+   "sha256": "fea05a08cbd45a0a9135813da3bbb1edc56c36b579fbef8595a5773f635a7aff",
+   "size": 1704662
   }
  }
 }
