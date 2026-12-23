@@ -1,6 +1,10 @@
 CODE OF FURY
 © כל הזכויות שמורות – אלי עמוס
+אין להעתיק, להפיץ, למכור או לשנות את המשחק או חלקים ממנו ללא אישור בכתב מהמחבר.
+האיסור חל על המשחק ועל התוכן המקורי שלו. רכיבים של צד שלישי נשארים תחת הרישיונות שלהם, כמפורט למטה.
 © All rights reserved - Eli Amos
+No part of this game may be copied, distributed, sold or modified without the author's written permission.
+This applies to the game and its original content. Third-party components remain under their own licences, listed below.
 
 The game code, characters, stories, stages, music and sound effects were made for this game.
 The parts listed below were made by others and are used under their own licences. Each licence permits

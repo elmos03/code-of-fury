@@ -1,105 +1,121 @@
 {
- "version": "1.1.2",
+ "version": "1.2.0",
  "notes": [
-  "טעינה חלקה: המסך כבר לא נתקע בכניסה הראשונה לזירה, ופס הטעינה זז כל הזמן, גם בפתיחת המשחק.",
-  "Smooth loading: the screen no longer freezes the first time you enter a stage, and the loading bar keeps moving, also when the game starts."
+  "בגדים אמיתיים עם תפרים ושוליים לכל הלוחמים, חמש מציגות סיבובים שמתחלפות באקראי, קהל מגוון עם לבוש שמתאים למקום, ותאורה יפה יותר. מעכשיו המשחק מודיע לבד כשיש גרסה חדשה.",
+  "Real clothes with seams and hems for every fighter, five ring-card presenters who take turns at random, a varied crowd dressed for the place, and better light. From now on the game tells you by itself when a new version is out."
  ],
  "files": {
   "assets/anim.bin": {
-   "sha256": "333665407fe4bd0608d8e855261ccd2353b5bac1fab24ef5f9528f5ba98caa37",
-   "size": 2697440
+   "sha256": "0e93cf033cf94dc5eed0f58a5c5483bc2e03e78ffefd388d60ed132321460694",
+   "size": 2886072
   },
   "assets/ch/ashmedai.bin": {
-   "sha256": "70b787290e73dbbb28bf46b82abed48a1085738b9706429903024b94cb306b0d",
-   "size": 1482196
+   "sha256": "992dd69101a54589fdcbf8bc4606fe735ed981058572921a2b9c49c817e88e4c",
+   "size": 2120160
   },
   "assets/ch/axiom.bin": {
-   "sha256": "77da75ab1c1b1b361dcca73351713fb3af0b824ce38089401cea5c3021238e32",
-   "size": 1258412
+   "sha256": "8012e21c263f22a0662bf90d2ff15b08874aaf371d383e8ef1bb84d1e970fb7a",
+   "size": 2626888
   },
   "assets/ch/damian.bin": {
-   "sha256": "f15ee328e2543c08793e55989df36d308e56ac5f966738ab0f507903885b3a3b",
-   "size": 1139628
+   "sha256": "a316fa00b828cc014c3f86082ac7f6191071621c709eb560368222f7768819d5",
+   "size": 1260716
   },
   "assets/ch/grom.bin": {
-   "sha256": "868bd3ca605a112d253f0af5f7ca426d7b39075063017a6d4a0a3c396428b148",
-   "size": 1123324
+   "sha256": "747e5b38444d3aa576f8907801fd0cdcf8169e63f8605c7220e53f19e3db65be",
+   "size": 1691340
   },
   "assets/ch/hakon.bin": {
-   "sha256": "0eb61f1badfc852a53cd90bed9c4fc88748688c09533296be310bf5f416c8abe",
-   "size": 1652912
+   "sha256": "959eb2915cb098e9cbc97abafd51006fa4853ec12132bc432a5455f9a9807662",
+   "size": 1875496
   },
   "assets/ch/kaida.bin": {
-   "sha256": "2d55f0f6634820faac69aa73597a441051a9e98b66555fee0724f8f7a7bac0e8",
-   "size": 1416412
+   "sha256": "999b9e8bc7a568f7c6386288b627c96ff7b2265ccfe55d2bfb77d1b54fc483a5",
+   "size": 2615312
   },
   "assets/ch/kofi.bin": {
-   "sha256": "a38a0d04f09bcb65ac237b72c5af0e15afb2847a8c8ddbc94b909775b72b44e5",
-   "size": 1077364
+   "sha256": "971ad6f6769b5ef5e09107374423f37a4fe5d2fe91348be30242a413394eef52",
+   "size": 1687336
   },
   "assets/ch/layla.bin": {
-   "sha256": "4657f3601e768d9877b6d938828ca58a6ee4173a144cf0b3dc53334caf8d3eea",
-   "size": 1283528
+   "sha256": "46775fdd6bd28d5af1195d2ce16c137f9dc7034fb25812b728c6a3ea91c3bb63",
+   "size": 1819492
   },
   "assets/ch/lilith.bin": {
-   "sha256": "72ed95eaba50edbdcae9653b779ddf0d37f6768b998d268c8c9ab9b5e2d4e08a",
-   "size": 1487200
+   "sha256": "0a352753f7f896babeb4b75cf3095755e14c35a9e78f169b4c1ea155b0a93649",
+   "size": 2678232
   },
   "assets/ch/mateus.bin": {
-   "sha256": "f2ccb4782e69b1db4b04e295fd2252f1a2feee6efb89b5bb503eaafbc02ecd5d",
-   "size": 1127268
+   "sha256": "fc2c23e4a91fca1b663110552e3aed4c85ba790532272cc206b504a2d6bbde43",
+   "size": 1204132
   },
   "assets/ch/mei.bin": {
-   "sha256": "d8b455a673f40fc4c5646b45a76212134e3393d7001f21d5c544e7557fe1cf81",
-   "size": 1445452
+   "sha256": "091dda3d85b740fa60612386a702d6b48b041d13f61ccc796a9f8ff250750c5d",
+   "size": 2072044
   },
   "assets/ch/mirela.bin": {
-   "sha256": "b317c1b07d35f0d48e1c55de364dfefa4ae831c4fc9525b1cd53839e07cb1c8f",
-   "size": 1438156
+   "sha256": "73698c2250a888a4268d322f566792ec464ff2866d060d2e4118a869a4b769c0",
+   "size": 2224644
   },
   "assets/ch/noa.bin": {
-   "sha256": "61b9badbc4f42a59116b76d9095d6eb150a8de816173c2ea7926e36002d5614e",
-   "size": 1056828
+   "sha256": "786136f7a6dd2000c3b292c0059b25660f5987583f1f16f9416c36d1c092667b",
+   "size": 1118920
   },
   "assets/ch/otto.bin": {
-   "sha256": "5f7b27076f9a1af1e9bfd21824d9e76e3071072b1f65961140799d4b3e5b9bc4",
-   "size": 1177708
+   "sha256": "2752e8fae8d44f6cd37bac5f19d0538ba1b660652ddd23e23eaf358ba1adeed3",
+   "size": 1272972
   },
   "assets/ch/referee.bin": {
-   "sha256": "3493d5ad653a5acfe9a9f3ac564000549db4f1bf664b834b42c2f49e738654a4",
-   "size": 994592
+   "sha256": "36cbba755dafde57b8502f1a7a285391f2548996163807bb2380081b2a705dfa",
+   "size": 1073868
   },
   "assets/ch/ren.bin": {
-   "sha256": "161239611dc5a02803a5b7ea47db4af6c9facf6951d430e050c8a49ed011eef6",
-   "size": 909624
+   "sha256": "e85e582b290fbee1c62b80bf0ff38661cfce18262b6dec4e75286f22023cb9f4",
+   "size": 1360952
   },
-  "assets/ch/ringcard.bin": {
-   "sha256": "0f0521d77d9a8dc87f89a5cc2bb3acebbfe811532cb06d17ec9fc05c2e2f09ef",
-   "size": 1134716
+  "assets/ch/ring1.bin": {
+   "sha256": "bb18e6465f3ef41ff6d8991b12c9f14032f9b6a93ddbcd049f7e43035216d8c8",
+   "size": 2304804
+  },
+  "assets/ch/ring2.bin": {
+   "sha256": "04425e6deaaee830ec248acb3a9464e55f657bdeb3071a4f3cb11987dfe36f3f",
+   "size": 2032316
+  },
+  "assets/ch/ring3.bin": {
+   "sha256": "79040504ba5d24c7988d9e547b79250ce9f09b55c89501d88e55687650a3f02e",
+   "size": 2060912
+  },
+  "assets/ch/ring4.bin": {
+   "sha256": "8f7b18da0a3d2a545d83d934a503e7a063bdb4e24480e189c82a71a4c44a1960",
+   "size": 2130000
+  },
+  "assets/ch/ring5.bin": {
+   "sha256": "168999120a6670c6128baea211b4496f6db57b26174c3672e51cf09852cf2ce8",
+   "size": 1869640
   },
   "assets/ch/rosa.bin": {
-   "sha256": "90af0a74b963850d3d2ad50dd8922ddaaf7c327450224183066b69d8211d8560",
-   "size": 1383444
+   "sha256": "7830f1a3b7fde60f8b5b29564e06f7326d41f9ba9956365d6eb7ecf460b963fb",
+   "size": 2192032
   },
   "assets/ch/scarlett.bin": {
-   "sha256": "46de261886d5be8c9b5e0d8e0beb99b6175f725dee84968346798c9d46c955be",
-   "size": 1642744
+   "sha256": "e0d645bbdf92d9ed73876d2a45004390b54c04f93713c92818ab177e59857337",
+   "size": 2367492
   },
   "assets/ch/tao.bin": {
-   "sha256": "d98e1bed789ec25e592895ef95fe9f7e3ebf8e340ba6df9f0e287dc4427ece93",
-   "size": 1709732
+   "sha256": "555d710b3723dc0b3867feb961d753744e49a25f4eddc000177119d64984a76d",
+   "size": 2908268
   },
   "assets/ch/uri.bin": {
-   "sha256": "b52201285348dddb96d7b3c7ebdb2fe6a7bded0265263c5062f7afe966ba4d08",
-   "size": 1014656
+   "sha256": "fd8b9888d556c859217792ca362948051273dde64a744b75fadd2cab99398f6b",
+   "size": 1166544
   },
   "assets/ch/yael.bin": {
-   "sha256": "43faa4d2bd7c51bade504ede9c1bf21430124e7ae958a78c00c6029d22122405",
-   "size": 1505380
+   "sha256": "6f44c3e0aecbca516ebd61798fe606cb946358b5e33a660033fffa3801623b0a",
+   "size": 2565192
   },
   "assets/ch/zuri.bin": {
-   "sha256": "083af666854ac5f4e36799693789029a5c1f61e610da4692395219c48c068ea3",
-   "size": 1333744
+   "sha256": "a32c31fdf327adb2b6cc9c44294a37f440d387e05973897890deca9c8f69b0a2",
+   "size": 2225396
   },
   "assets/fl/barrel.bin": {
    "sha256": "08dc980e9a1a46eee7319e618f0db4758259ae25a4e5d3ad8d3d131bc66a6189",
@@ -146,8 +162,8 @@
    "size": 85996
   },
   "assets/fl/crowd.bin": {
-   "sha256": "eb011ac50f5c9cd00fa6bca93e1c58d5a8a844771f78237c5dbe06aa3dd7773f",
-   "size": 8914376
+   "sha256": "73b9e51216093e04a04c8808776932689e65475e496f1ba85002b6010100b577",
+   "size": 13875611
   },
   "assets/fl/cyp.bin": {
    "sha256": "ac8db7e82bbfd4d99c6b9de5d7433ef12ca4058081b9f1510b0480c97ac290b5",
@@ -382,8 +398,8 @@
    "size": 19244
   },
   "assets/st/civ.webp": {
-   "sha256": "20a49b1e265c74a8cbe2a89844ad4d41508549bacbbc854c001a1373a8155dde",
-   "size": 778742
+   "sha256": "baad9374849e5db898a9d6940d8b2f04db647550d384f81437d2e7e442bf0b84",
+   "size": 1299356
   },
   "assets/st/cobble.webp": {
    "sha256": "76dceea2a499973f23e15f09106af856b589fa5c997aa243cdcc33ca6f65ac61",
@@ -845,6 +861,10 @@
    "sha256": "9a7a2c27eabc968a51ef1f386e2aacc5b2d8e379a35ffe9d6ee11e99bf070022",
    "size": 436832
   },
+  "assets/tex/bakedhairnormal_n.webp": {
+   "sha256": "128af5364ee656ae2b51d0332c7b70d20edaea4229848635457b2910e98c082b",
+   "size": 125202
+  },
   "assets/tex/balletflats.webp": {
    "sha256": "005309a41a8691a15c912bdd4851631f5826009415761ea08606e8241867d288",
    "size": 239506
@@ -884,6 +904,10 @@
   "assets/tex/braid01_diffuse.webp": {
    "sha256": "ffe7c7fc3bd713e3a8d16e0b160211eccc2902705527399c55c9bff7c0fc83c3",
    "size": 47522
+  },
+  "assets/tex/braid01_diffuse_grapewash.webp": {
+   "sha256": "935c80841e169e1477261f44e4b25d58ef4b646b05fccc6487a700a804337f9f",
+   "size": 72012
   },
   "assets/tex/brown_eye.webp": {
    "sha256": "fd6b419a8afe5376a76d7ebf60609eb9bc6b05d0fa03e647b319989703c863ef",
@@ -1029,6 +1053,10 @@
    "sha256": "bfab8dc80a6d83f868e2d321cf246b19e4a10cf412834fe1375ae70410fa9c54",
    "size": 14326
   },
+  "assets/tex/gingerhair.webp": {
+   "sha256": "5d9e7fdfcfe11e49a7c5ee3e272e225ef7f9dbdb2fee9e2fa2d96d453cf70bd8",
+   "size": 274368
+  },
   "assets/tex/green_eye.webp": {
    "sha256": "41dde959715b1cff31ede952a567575daa7e379ab60fda59d9d144a7f28d5f95",
    "size": 11692
@@ -1036,6 +1064,10 @@
   "assets/tex/grey_eye.webp": {
    "sha256": "52d117301ef952ee6a5426b168ae14171c5281d852547fcf93523945b51ae31d",
    "size": 11900
+  },
+  "assets/tex/hair.webp": {
+   "sha256": "41e35e82132880cc0a43d29fb654b822407a1abec906bfa24ddba9e1104bd59c",
+   "size": 153192
   },
   "assets/tex/ice_eye.webp": {
    "sha256": "a2904c338feffc72c54b773d05258bd38915cc345f95e1ebb8a61b1d8a8b5a15",
@@ -1173,6 +1205,14 @@
    "sha256": "f6a5d667b365231bc89ea0bc30af4b3ca85e119d203d066e58f00a38e7e7153b",
    "size": 584274
   },
+  "assets/tex/shaggy_green_diff.webp": {
+   "sha256": "0930d980deb8d3f7de104468b25073c819e5f017370336a293f2a60c318f140a",
+   "size": 29328
+  },
+  "assets/tex/shaggy_green_norm_n.webp": {
+   "sha256": "2bf3a2b1075d1001a2b53a78d6107787eed1b9cea4857edadcc7931795cc795f",
+   "size": 75474
+  },
   "assets/tex/shoes03_diffuse.webp": {
    "sha256": "77bcdcad5b8518381821e56bd9d5c5345f5f36b96720c40f035131183cc23776",
    "size": 29390
@@ -1197,6 +1237,26 @@
    "sha256": "30dd873b8ea22403e5960264a133134a4b8b0cb7feec33cf661a079c7cdefe88",
    "size": 158668
   },
+  "assets/tex/skin_ring1.webp": {
+   "sha256": "11d5cfc402eb2947d6e4b9a1dc4c6323ee3c3a38ac703e07811f9a34ded83d57",
+   "size": 173160
+  },
+  "assets/tex/skin_ring2.webp": {
+   "sha256": "651ff9f6d44216066ff91d0ae350ee6ab90aefed38b99db1ee6246a1dcff8e0e",
+   "size": 127180
+  },
+  "assets/tex/skin_ring3.webp": {
+   "sha256": "a1f1aac2f6ff9954597b7a596f1096c69a93ffa8783a36491fbcfa93681c2418",
+   "size": 218494
+  },
+  "assets/tex/skin_ring4.webp": {
+   "sha256": "db96fac2532070d639e2906c2f9f244ee18f29057b85a1a0a17986e7637254d6",
+   "size": 169042
+  },
+  "assets/tex/skin_ring5.webp": {
+   "sha256": "121118beb3ebd48edf5f68bea7bacae1bcac76be5c2e9385b862fb3244788492",
+   "size": 166844
+  },
   "assets/tex/skin_viking.webp": {
    "sha256": "f11a6625072b5032e6ed4de293635c63c0dd5c2a10f12a20efbad5b2dac128b8",
    "size": 264028
@@ -1204,6 +1264,18 @@
   "assets/tex/skin_viking_n.webp": {
    "sha256": "b7906c2056d5f6ffc7c8bd1af203663f9938ad2fbfdd326356659878d44e2c55",
    "size": 873990
+  },
+  "assets/tex/straight_bangs_diff.webp": {
+   "sha256": "48e697420b614556e9583ceea4908a94815427e98d9049008c375e8bd08dbbbb",
+   "size": 60962
+  },
+  "assets/tex/straight_bangs_objnorm_n.webp": {
+   "sha256": "c128168d52e678053b721c07356bbf17efe5a4795f03d97135a1c253431d7d6e",
+   "size": 45144
+  },
+  "assets/tex/strawberryblondhair.webp": {
+   "sha256": "07d7bd936288c9944fa6767fd06395756d0b23f15118a4a0b3debe1b1b315272",
+   "size": 289768
   },
   "assets/tex/teeth.webp": {
    "sha256": "b2a1469f55d39b7c89387d4d4ce8656cecb5862c95f9e5b494e444afe2f78b59",
@@ -1482,8 +1554,8 @@
    "size": 52642
   },
   "app.js": {
-   "sha256": "fea05a08cbd45a0a9135813da3bbb1edc56c36b579fbef8595a5773f635a7aff",
-   "size": 1704662
+   "sha256": "b193148e036d12492060bce3a0b7d94ea8cbcdf730147764e760c6863f114475",
+   "size": 1720366
   }
  }
 }

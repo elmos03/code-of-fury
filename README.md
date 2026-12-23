@@ -1,12 +1,13 @@
 # Code of Fury
 
-© כל הזכויות שמורות – אלי עמוס
+© כל הזכויות שמורות – אלי עמוס  
+אין להעתיק, להפיץ, למכור או לשנות את המשחק או חלקים ממנו ללא אישור בכתב מהמחבר.
 
-קובצי העדכון של המשחק Code of Fury. המשחק מוריד מכאן רק כשלוחצים בו על "עדכון תוכנה".
+קובצי העדכון של המשחק Code of Fury. המשחק בודק כאן בכל פתיחה אם יש גרסה חדשה, ומוריד אותה רק אם מאשרים.
 
-קוד המשחק והתוכן המקורי אינם מותרים להעתקה או להפצה בלי אישור. חלקים שנוצרו בידי אחרים משמשים לפי הרישיון שלהם: [LICENSES.txt](LICENSES.txt).
+האיסור חל על המשחק ועל התוכן המקורי שלו. רכיבים של צד שלישי נשארים תחת הרישיונות שלהם: [LICENSES.txt](LICENSES.txt).
 כל הדמויות והאירועים בדיוניים. המקומות האמיתיים מוצגים כתפאורה בלבד, ואין קשר לגוף, לעסק או למועדון כלשהו.
 
 ---
 
-Update files for the game Code of Fury. All rights reserved. Third-party parts are used under their own licences, listed in [LICENSES.txt](LICENSES.txt).
+Update files for the game Code of Fury. All rights reserved. No part of this game may be copied, distributed, sold or modified without the author's written permission. Third-party parts are used under their own licences, listed in [LICENSES.txt](LICENSES.txt).
