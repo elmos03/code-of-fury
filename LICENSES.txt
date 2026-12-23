@@ -25,7 +25,13 @@ pmndrs assets (HDRI) - CC0 1.0 - github.com/pmndrs/assets
 VCSL (instrument samples used in the music) - Versilian Studios LLC. - CC0 1.0 - github.com/sgossner/VCSL
 Big Rusty Drums, Black And Green Guitars, Black And Blue Basses, Shinyguitar (instrument samples used in the
   music) - Karoryfer Samples - CC0 1.0 - github.com/sfzinstruments
-Spoken lines: every voice in the game is computer generated, no real person speaks. They were made with BlueTTS
+Effort sounds and shouts of the fighters: cut, tuned and mixed from recordings published on freesound.org, taken from the FSD50K dataset
+(Fonseca et al., Universitat Pompeu Fabra, CC BY 4.0, https://zenodo.org/records/4060432).
+  CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), changed for this game: 11linda (quick female scream; pain: ouch; dying female; battle shouts),
+  Aiwha (Man breathing - 1), AderuMoro (Gasps; Shaky breaths), OwlStorm (Female Breathing Heavily 2), LiamG_SFX (Battle Cry 1-6), xtrgamr (A Scream), anaphy (Female vocal pack 1)
+  CC0 1.0: Halgrimm, AbuNijmeh, Kodack, slimclic, missozzy, Reitanna, Vidrik, TheAtomicBrain, tcrocker68
+
+Spoken lines: every spoken voice in the game is computer generated, no real person speaks the lines. They were made with BlueTTS
   (the models themselves are not included):
   BlueTTS - Maxim Melichov and contributors - MIT; its audio decoder comes from Supertonic-3 by Supertone Inc. -
   BigScience OpenRAIL-M (the use restrictions of that licence are respected)

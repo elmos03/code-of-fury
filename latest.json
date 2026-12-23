@@ -1,13 +1,13 @@
 {
- "version": "1.1.0",
+ "version": "1.1.1",
  "notes": [
-  "משחק בחלון משלו ובמסך מלא. עלייה חלקה יותר, הליכה ותנועות טבעיות, 84 מכות חדשות בשני כפתורים, יריבים ערניים וקולות חדשים.",
-  "Its own window and full screen. Smoother start, natural walking and movement, 84 new two-button strikes, livelier opponents and new voices."
+  "תיקונים לפי בקשות: מסך סאונד עם השתקה, כפתור חזרה בכל בחירה, טעינה עם התקדמות, הליכה חדשה, קולות מאמץ אמיתיים, קהל פעיל, שופט וניצחונות מתוקנים וקרב חלק יותר.",
+  "Requested fixes: sound screen with mute, a back button everywhere, loading with progress, new footwork, real effort voices, a livelier crowd, a fixed referee and victories, and smoother fights."
  ],
  "files": {
   "assets/anim.bin": {
-   "sha256": "10d6503f81fb5a9d779e886bf989e7cce2f14c32a5140c6246fdcaee4f38dfe2",
-   "size": 2566352
+   "sha256": "333665407fe4bd0608d8e855261ccd2353b5bac1fab24ef5f9528f5ba98caa37",
+   "size": 2697440
   },
   "assets/ch/ashmedai.bin": {
    "sha256": "70b787290e73dbbb28bf46b82abed48a1085738b9706429903024b94cb306b0d",
@@ -74,8 +74,8 @@
    "size": 909624
   },
   "assets/ch/ringcard.bin": {
-   "sha256": "399382369a95720b194d32157fa9f86320f86ebb84a966897329e19cfff0c7f5",
-   "size": 1125884
+   "sha256": "0f0521d77d9a8dc87f89a5cc2bb3acebbfe811532cb06d17ec9fc05c2e2f09ef",
+   "size": 1134716
   },
   "assets/ch/rosa.bin": {
    "sha256": "90af0a74b963850d3d2ad50dd8922ddaaf7c327450224183066b69d8211d8560",
@@ -94,8 +94,8 @@
    "size": 1014656
   },
   "assets/ch/yael.bin": {
-   "sha256": "1af484dddbbd9c4e9fd819dd37ff4fcfec6338b5cce1bd816d91ee63c821a688",
-   "size": 1498328
+   "sha256": "43faa4d2bd7c51bade504ede9c1bf21430124e7ae958a78c00c6029d22122405",
+   "size": 1505380
   },
   "assets/ch/zuri.bin": {
    "sha256": "083af666854ac5f4e36799693789029a5c1f61e610da4692395219c48c068ea3",
@@ -314,8 +314,8 @@
    "size": 1109098
   },
   "assets/snd/sfx.bin": {
-   "sha256": "ef1360e5f193d1578edff0050e890c41b169f718381a226c91dfac585266acca",
-   "size": 1406922
+   "sha256": "9f3bd9186ff43da78fa1ef330894c9697482706b3c086e35b89f300019f193c7",
+   "size": 1633789
   },
   "assets/snd/v_en.bin": {
    "sha256": "b02dbde49636a3e6889eacfa83d2b95d51f1819fe82fb698ec1ebc583c5da870",
@@ -1482,8 +1482,8 @@
    "size": 52642
   },
   "app.js": {
-   "sha256": "f3c1dd6f1488f7e922ca2b884f307fc3e0a7ddcae592945dcb0bcbd725044ef2",
-   "size": 1686843
+   "sha256": "b55119a9951d1649f43d8c34d53770e8ae11f86f44c921b81a303904395153fa",
+   "size": 1701244
   }
  }
 }
